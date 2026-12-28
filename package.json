@@ -1,0 +1,29 @@
+{
+  "name": "handoff-skill",
+  "version": "1.0.0",
+  "description": "Cross-agent /handoff and /resume skills for Google Antigravity and Claude Code",
+  "bin": {
+    "handoff-skill": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "commands",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "antigravity",
+    "claude-code",
+    "handoff",
+    "agent-skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rgunawans/handoff-skill.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
